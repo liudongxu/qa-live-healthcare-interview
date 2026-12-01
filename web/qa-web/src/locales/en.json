@@ -1,0 +1,30 @@
+{
+  "home": {
+    "language": "Language",
+    "title": "Professional Online Healthcare Consultation",
+    "subtitle": "Connecting patients with qualified doctors for convenient and efficient medical advice",
+    "features": [
+      "Professional medical team",
+      "Real-time online consultation",
+      "Private and secure care"
+    ],
+    "startConsultation": "Start consultation",
+    "viewDoctors": "View doctors",
+    "stats": {
+      "doctors": "Doctors",
+      "questions": "Total questions",
+      "pending": "Pending questions",
+      "rooms": "Online rooms"
+    },
+    "rooms": {
+      "title": "Open consultation rooms",
+      "subtitle": "The following doctors are accepting consultations",
+      "online": "Online",
+      "enter": "Enter room",
+      "loading": "Loading doctors...",
+      "error": "Failed to load doctors",
+      "empty": "No open rooms yet",
+      "retry": "Retry"
+    }
+  }
+}

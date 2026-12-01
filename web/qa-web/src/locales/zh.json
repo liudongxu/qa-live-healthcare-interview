@@ -1,0 +1,30 @@
+{
+  "home": {
+    "language": "语言",
+    "title": "专业在线医疗问诊平台",
+    "subtitle": "连接专业医生与患者，提供便捷、高效的医疗咨询服务",
+    "features": [
+      "专业医生团队",
+      "实时在线问诊",
+      "隐私安全保护"
+    ],
+    "startConsultation": "立即问诊",
+    "viewDoctors": "查看医生",
+    "stats": {
+      "doctors": "专业医生",
+      "questions": "问题总数",
+      "pending": "待响应问题",
+      "rooms": "在线诊室"
+    },
+    "rooms": {
+      "title": "开放诊室",
+      "subtitle": "以下医生诊室正在开放，欢迎咨询",
+      "online": "在线",
+      "enter": "进入诊室",
+      "loading": "正在加载医生列表...",
+      "error": "医生列表加载失败",
+      "empty": "暂无开放诊室",
+      "retry": "重新加载"
+    }
+  }
+}
